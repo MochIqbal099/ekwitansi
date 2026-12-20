@@ -1,0 +1,199 @@
+@import "tailwindcss";
+
+/* ===== DESIGN TOKENS — rsi_arofah_e_kwitansi_design_system.md ===== */
+:root {
+  --primary: #003e1c;
+  --on-primary: #ffffff;
+  --primary-container: #1e5631;
+  --on-primary-container: #8fca9b;
+  --secondary: #4e6451;
+  --on-secondary: #ffffff;
+  --secondary-container: #d0e9d1;
+  --on-secondary-container: #546a57;
+  --tertiary: #5b222e;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #773844;
+  --on-tertiary-container: #faa5b2;
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+  --background: #f8faf4;
+  --on-background: #191c19;
+  --surface: #f8faf4;
+  --surface-dim: #d9dbd5;
+  --surface-bright: #f8faf4;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f2f4ee;
+  --surface-container: #edefe9;
+  --surface-container-high: #e7e9e3;
+  --surface-container-highest: #e1e3dd;
+  --on-surface: #191c19;
+  --surface-variant: #dce5da;
+  --on-surface-variant: #414941;
+  --outline: #717970;
+  --outline-variant: #c0c9be;
+  --inverse-surface: #2e312e;
+  --inverse-on-surface: #eff1ec;
+  --inverse-primary: #99d4a4;
+  --font-pt-serif: "PT Serif", serif;
+  --font-pt-sans: "PT Sans", sans-serif;
+  --font-pt-mono: "PT Mono", monospace;
+}
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-tertiary: var(--tertiary);
+  --color-on-tertiary: var(--on-tertiary);
+  --color-tertiary-container: var(--tertiary-container);
+  --color-on-tertiary-container: var(--on-tertiary-container);
+  --color-error: var(--error);
+  --color-on-error: var(--on-error);
+  --color-error-container: var(--error-container);
+  --color-on-error-container: var(--on-error-container);
+  --color-background: var(--background);
+  --color-on-background: var(--on-background);
+  --color-surface: var(--surface);
+  --color-surface-dim: var(--surface-dim);
+  --color-surface-bright: var(--surface-bright);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-on-surface: var(--on-surface);
+  --color-surface-variant: var(--surface-variant);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-inverse-surface: var(--inverse-surface);
+  --color-inverse-on-surface: var(--inverse-on-surface);
+  --color-inverse-primary: var(--inverse-primary);
+
+  --font-display: var(--font-pt-serif), sans-serif;
+  --font-headline: var(--font-pt-serif), sans-serif;
+  --font-title: var(--font-pt-sans), sans-serif;
+  --font-body: var(--font-pt-sans), sans-serif;
+  --font-label: var(--font-pt-sans), sans-serif;
+  --font-mono: var(--font-pt-mono), monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 40px;
+  --spacing-page-margin: 24px;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 42px;
+  --text-display-lg--letter-spacing: 0.5px;
+  --text-display-lg--font-weight: 700;
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 34px;
+  --text-display-lg-mobile--letter-spacing: 0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+  --text-headline-lg: 26px;
+  --text-headline-lg--line-height: 32px;
+  --text-headline-lg--letter-spacing: 0.25px;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 28px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 700;
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 24px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 700;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 22px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 700;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.2px;
+  --text-label-lg--font-weight: 700;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.4px;
+  --text-label-md--font-weight: 700;
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.5px;
+  --text-label-sm--font-weight: 700;
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0.3px;
+  --text-mono-md--font-weight: 700;
+
+  --duration-state-change: 120ms;
+  --duration-surface-enter: 200ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
+
+body {
+  background: var(--surface);
+  color: var(--on-surface);
+  font-family: var(--font-pt-sans), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Vertical ribbon from the design system */
+.kwitansi-vertical {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* ===== Isi kwitansi: lebar dinamis mengikuti preview (100% wadah), tinggi mengikuti isi ===== */
+.receipt-frame {
+  width: 100%;
+}
+
+.receipt-sheet--contain {
+  width: 100%;
+  height: auto;
+}
+
+/* ===== PRINT: sama persis dengan preview — lebar 100%, tinggi mengikuti isi ===== */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
+
+@media print {
+
+  .receipt-sheet,
+  .receipt-sheet * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .receipt-sheet {
+    box-shadow: none;
+  }
+}
