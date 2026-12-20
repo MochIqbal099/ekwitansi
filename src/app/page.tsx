@@ -155,7 +155,7 @@ export default function Home() {
                 type="text"
                 value={data.nomor}
                 onChange={(e) => setField("nomor", e.target.value)}
-                placeholder="RCPT Di E-HOS..."
+                placeholder="RCPT COB Di E-HOS..."
                 className={`${inputBase} font-mono text-mono-md`}
               />
             </label>
