@@ -100,7 +100,7 @@ export default function Home() {
             data-design-text-token="mono-md"
             className="font-mono text-mono-md tabular-nums text-on-surface-variant"
           >
-            {data.nomor || "RSIA/YYYYMMDD/000000"}
+            {data.nomor || "RCPT Di E-HOS"}
           </span>
         </div>
 
@@ -155,7 +155,7 @@ export default function Home() {
                 type="text"
                 value={data.nomor}
                 onChange={(e) => setField("nomor", e.target.value)}
-                placeholder="RSIA/20261120/002091"
+                placeholder="RCPT Di E-HOS..."
                 className={`${inputBase} font-mono text-mono-md`}
               />
             </label>
@@ -168,7 +168,7 @@ export default function Home() {
                 rows={2}
                 value={data.untukPembayaran}
                 onChange={(e) => setField("untukPembayaran", e.target.value)}
-                placeholder="BIAYA RAWAT INAP"
+                placeholder="Keterangan..."
                 className={`${inputBase} font-title text-title-md`}
               />
             </label>
@@ -182,7 +182,7 @@ export default function Home() {
                 inputMode="numeric"
                 value={data.nilai ? data.nilai.toLocaleString("id-ID") : ""}
                 onChange={(e) => setField("nilai", parseInt(e.target.value.replace(/\D/g, ""), 10) || 0)}
-                placeholder="2.011.248"
+                placeholder="Nominal..."
                 className={`${inputBase} font-mono text-mono-md`}
               />
             </label>
@@ -195,7 +195,7 @@ export default function Home() {
                 type="text"
                 value={data.namaKasir}
                 onChange={(e) => setField("namaKasir", e.target.value)}
-                placeholder="FITATUL"
+                placeholder="Nama Kasir..."
                 className={`${inputBase} font-title text-title-md`}
               />
             </label>
