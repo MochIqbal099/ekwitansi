@@ -6,6 +6,10 @@ import { CopyIcon, PrintIcon, VerifiedIcon } from "@/components/Icons";
 import { formatTanggalKwitansi, formatRupiahSistem, terbilangRupiah } from "@/lib/terbilang";
 import { EMPTY_KWITANSI, STORAGE_KEY, type KwitansiData } from "@/lib/types";
 
+const OPSI_PEMBAYARAN = [
+  "Perawatan dan pengobatan peserta (BPJS Ketenagakerjaan) yang dirawat di RS Islam Arofah Mojosari",
+];
+
 function todayISO() {
   const d = new Date();
   const pad = (n: number) => String(n).padStart(2, "0");
@@ -164,13 +168,19 @@ export default function Home() {
               <span data-design-text-token="label-md" className="font-label text-label-md uppercase tracking-wider text-on-surface-variant">
                 Untuk Pembayaran
               </span>
-              <textarea
-                rows={2}
+              <input
+                type="text"
                 value={data.untukPembayaran}
                 onChange={(e) => setField("untukPembayaran", e.target.value)}
-                placeholder="Keterangan..."
+                placeholder="Pilih opsi atau ketik keterangan..."
+                list="opsi-pembayaran"
                 className={`${inputBase} font-title text-title-md`}
               />
+              <datalist id="opsi-pembayaran">
+                {OPSI_PEMBAYARAN.map((opsi) => (
+                  <option key={opsi} value={opsi} />
+                ))}
+              </datalist>
             </label>
 
             <label className="flex flex-col gap-gutter-xs">
