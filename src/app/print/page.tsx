@@ -23,7 +23,7 @@ export default function PrintPage() {
     } catch {
       /* abaikan */
     }
-    setData({ ...stored, tanggal: stored.tanggal || todayISO() });
+    setData({ ...stored, tanggal: todayISO() });
     setReady(true);
   }, []);
 

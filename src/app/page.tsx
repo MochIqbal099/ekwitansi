@@ -30,7 +30,7 @@ export default function Home() {
 
   useEffect(() => {
     const stored = loadData();
-    setData({ ...stored, tanggal: stored.tanggal || todayISO() });
+    setData({ ...stored, tanggal: todayISO() });
     setLoaded(true);
   }, []);
 
